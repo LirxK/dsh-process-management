@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Process Management",
+    "description": "One right-sidebar tab for a whole run: goal progress, plan mode, artifacts, sources, web pages, background jobs, and skills/MCP. It keeps the native DSH feel — opening files, previewing plans, opening links, and the row menus all work the way you already know, so there is barely anything to learn. Narrow the panel to about half width to watch it while chatting, and the conversation takes its space back the moment you switch tabs. Open the right-sidebar tab menu and pick \"Process Management\"; works on both desktop and web, and the data is rendered locally.",
+    "detail": "docs/DETAIL.md"
+  }
+}

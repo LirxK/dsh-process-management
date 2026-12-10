@@ -1,0 +1,46 @@
+{
+  "name": "dsh-process-management-ql",
+  "version": "1.0.1",
+  "description": "Process management panel for DeepSeek Harness: goal progress, plan mode, artifacts, sources, web pages, background jobs and skills/MCP in one right-sidebar tab",
+  "icon": "./docs/icon.svg",
+  "license": "MIT",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./cordis.patch.yml": "./cordis.patch.yml"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/LirxK/dsh-process-management.git"
+  },
+  "homepage": "https://github.com/LirxK/dsh-process-management#readme",
+  "bugs": {
+    "url": "https://github.com/LirxK/dsh-process-management/issues"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "process-management",
+    "sidebar"
+  ],
+  "engines": {
+    "dsh": ">=0.2.1-rc.3",
+    "node": ">=20"
+  },
+  "dsh": {
+    "manifestVersion": 1,
+    "engines": {
+      "dsh": ">=0.2.1-rc.3"
+    },
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": []
+    }
+  }
+}
