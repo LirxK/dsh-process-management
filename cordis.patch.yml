@@ -1,0 +1,8 @@
+# dsh-process-management-ql bundle patch
+#
+# Installed by the DSH plugin manager (or `dsh plugin add <path>`); this patch
+# inserts the plugin row into the active profile.
+- insert:
+    - id: process-management
+      name: 'dsh-process-management-ql'
+      config: {}
