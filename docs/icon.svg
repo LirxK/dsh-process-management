@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Process Management">
+  <rect x="8" y="20" width="112" height="88" rx="18" fill="none" stroke="#4D6BFE" stroke-width="8"/>
+  <path d="M32 52h18M32 68h42M32 84h30" stroke="#4D6BFE" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="88" cy="52" r="7" fill="#4D6BFE"/>
+  <circle cx="80" cy="68" r="7" fill="#4D6BFE"/>
+  <circle cx="68" cy="84" r="7" fill="#4D6BFE"/>
+</svg>

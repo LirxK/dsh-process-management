@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Process Management",
+    "description": "One collapsible side panel docked to the right of the conversation area for a whole run: aligned with the conversation's top and bottom edges, showing goal progress, plan mode, artifacts, sources, web pages, background jobs, and skills/MCP in one view. It keeps the native DSH feel — opening files, previewing plans, opening links, and the row menus all work the way you already know, so there is barely anything to learn. The host reserves room on the right so the transcript and composer shift left and nothing is covered; as space gets tight the panel narrows to 300px while continuing to push the conversation aside, and while docked you can drag its left edge to resize between 300px and 480px (double-click to restore the adaptive width); only below about 732px does it switch to an overlay above the composer (click outside or press Esc to dismiss), stays hidden in embedded mode, never changes your left or right sidebar layout, and tucks itself away when the right sidebar opens. Click the \"Process Management\" icon in the session header to open or close it; works on both desktop and web, and the data is rendered locally.",
+    "detail": "docs/DETAIL.md"
+  }
+}
